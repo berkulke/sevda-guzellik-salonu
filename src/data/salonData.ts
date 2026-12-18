@@ -72,7 +72,7 @@ export const SERVICES: ServiceDetail[] = [
     id: 'lazer-epilasyon',
     slug: '/lazer-epilasyon',
     shortTitle: 'UMEX Plus Alexandrite Hibrit Lazer',
-    seoTitle: 'UMEX Plus Alexandrite Hibrit Lazer Epilasyon | Sevda Güzellik Salonu',
+    seoTitle: 'UMEX Plus Alexandrite Lazer | Sevda Güzellik Salonu',
     seoDescription:
       'Gaziantep Şahinbey Sevda Güzellik Salonu’nda soğuk hava üflemeli UMEX Plus Alexandrite Hibrit lazer epilasyon. Kıl ve cilt tipinize özel analiz, tek kişilik steril süitler ve ücretsiz ön görüşme.',
     badge: 'UMEX Plus • Soğuk Hava Üflemeli',
@@ -316,7 +316,7 @@ export const SERVICES: ServiceDetail[] = [
     id: 'bolgesel-incelme',
     slug: '/bolgesel-incelme',
     shortTitle: 'Bölgesel İncelme (EMS · G9 · Hobraz · Çatlak)',
-    seoTitle: 'Bölgesel İncelme, EMS, G9, Hobraz & Çatlak Bakımı | Sevda Güzellik',
+    seoTitle: 'Bölgesel İncelme, EMS, G9 & Hobraz | Sevda Güzellik',
     seoDescription:
       'Gaziantep Sevda Güzellik Salonu’nda EMS kas aktivasyonu, G9 derin titreşim, Hobraz şekillendirme ve çatlak uygulamaları ile sıkılaşma ve bölgesel incelme.',
     badge: 'EMS • G9 • Hobraz • Çatlak Bakımı',
@@ -438,7 +438,7 @@ export const SERVICES: ServiceDetail[] = [
     id: 'kalici-makyaj',
     slug: '/kalici-makyaj',
     shortTitle: 'Microblading, Dudak Renklendirme & Dövme Silme',
-    seoTitle: 'Microblading Kıl Tekniği Kaş, Dudak Renklendirme & Dövme Silme | Sevda Güzellik',
+    seoTitle: 'Microblading, Dudak & Dövme Silme | Sevda Güzellik',
     seoDescription:
       'Altın oran yüz ölçümüyle doğal Microblading kıl tekniği kaş, dudak renklendirme ve güvenli dövme silme uygulamaları.',
     badge: 'Microblading • Dudak • Dövme Silme',
@@ -572,7 +572,7 @@ export const SERVICES: ServiceDetail[] = [
     id: 'protez-tirnak',
     slug: '/protez-tirnak',
     shortTitle: 'Protez Tırnak & El-Ayak Bakımı',
-    seoTitle: 'Protez Tırnak, Kalıcı Oje & El-Ayak Bakımı | Sevda Güzellik Salonu',
+    seoTitle: 'Protez Tırnak & El-Ayak Bakımı | Sevda Güzellik',
     seoDescription:
       'Gaziantep Sevda Güzellik Salonu’nda otoklav sterilizasyonlu protez tırnak, kalıcı oje ve profesyonel el & ayak bakımı uygulamaları.',
     badge: 'Protez Tırnak • El & Ayak Bakımı',
@@ -694,7 +694,7 @@ export const SERVICES: ServiceDetail[] = [
     id: 'kirpik-ve-kas-tasarimi',
     slug: '/kirpik-ve-kas-tasarimi',
     shortTitle: 'Kirpik Lifting, İpek Kirpik & Kaş Laminasyonu',
-    seoTitle: 'Kirpik Lifting, İpek Kirpik, Kaş Laminasyonu & Keratin Botox | Sevda Güzellik',
+    seoTitle: 'Kirpik Lifting, İpek Kirpik & Kaş | Sevda Güzellik',
     seoDescription:
       'Gaziantep Sevda Güzellik Salonu’nda doğal kıvrımlı kirpik lifting, ipek kirpik, kaş laminasyonu ve besleyici keratin botox uygulamaları.',
     badge: 'Kirpik Lifting • İpek Kirpik • Keratin Botox',

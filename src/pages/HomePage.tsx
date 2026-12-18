@@ -120,7 +120,7 @@ export function HomePage() {
   return (
     <>
       <SeoHead
-        title="Sevda Güzellik Salonu Gaziantep | UMEX Plus Lazer & Cilt Bakımı"
+        title="Sevda Güzellik Salonu Gaziantep | Lazer & Cilt Bakımı"
         description="Sevda Güzellik Salonu (Şahinbey / Gaziantep): UMEX Plus Alexandrite Hibrit soğuk hava üflemeli lazer epilasyon, medikal cilt bakımı, bölgesel incelme, kalıcı makyaj ve tırnak tasarımı."
         path="/"
         faqs={HOME_FAQS.map((item) => ({ question: item.q, answer: item.a }))}
