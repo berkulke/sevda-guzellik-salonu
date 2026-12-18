@@ -96,7 +96,7 @@ async function run() {
     const outPath =
       route === '/'
         ? path.join(distDir, 'index.html')
-        : path.join(distDir, route.slice(1), 'index.html');
+        : path.join(distDir, `${route.slice(1)}.html`);
     fs.mkdirSync(path.dirname(outPath), { recursive: true });
     fs.writeFileSync(outPath, page, 'utf8');
   }
