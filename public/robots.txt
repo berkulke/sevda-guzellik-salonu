@@ -1,0 +1,12 @@
+User-Agent: *
+Allow: /
+
+User-Agent: GPTBot
+User-Agent: ClaudeBot
+User-Agent: PerplexityBot
+User-Agent: Google-Extended
+User-Agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+
+Sitemap: https://sevdaguzelliksalonu.com/sitemap.xml
